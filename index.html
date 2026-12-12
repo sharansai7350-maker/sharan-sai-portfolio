@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sharan Sai's M.Tech portfolio in Advanced Power Systems.">
+  <title>Sharan Sai | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <p class="eyebrow">PERSONAL PORTFOLIO</p>
+      <h1>Sharan Sai</h1>
+      <p class="subtitle">M.Tech Student <span aria-hidden="true">|</span> Advanced Power Systems</p>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="Main navigation">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main class="container">
+    <section id="about" class="panel">
+      <h2>About Me</h2>
+      <div class="about-content">
+        <img class="avatar" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='100' fill='%23dceafa'/%3E%3Ctext x='100' y='124' text-anchor='middle' font-family='Arial' font-size='76' font-weight='bold' fill='%23174b7a'%3ESS%3C/text%3E%3C/svg%3E" alt="Circular profile placeholder showing the initials SS">
+        <p>I am an M.Tech student specialising in Advanced Power Systems. I am interested in renewable-energy integration, power electronics and grid-connected inverter systems. I am currently developing my technical knowledge in MATLAB and Simulink and enjoy learning through practical projects.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="panel">
+      <h2>Skills</h2>
+      <ul class="skills-list">
+        <li>Power Systems</li><li>Electrical Engineering</li><li>MATLAB (Beginner)</li><li>Simulink (Learning)</li><li>HTML Basics</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="panel">
+      <h2>Projects</h2>
+      <div class="project-grid">
+        <article class="project-card"><h3>LCL Filter Design</h3><p>Study of an LCL filter for reducing switching harmonics in a grid-connected renewable-energy inverter.</p></article>
+        <article class="project-card"><h3>Adaptive Active Damping</h3><p>Exploration of capacitor-current feedback and adaptive gain for improving inverter stability.</p></article>
+        <article class="project-card"><h3>Power-System Analysis</h3><p>Academic work on power-system modelling, load flow and renewable-energy integration concepts.</p></article>
+      </div>
+    </section>
+
+    <section id="contact" class="panel">
+      <h2>Contact Me</h2>
+      <form class="contact-form" id="contactForm" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+        <label for="email">Email</label>
+        <input type="text" id="email" name="email" placeholder="Enter your email" inputmode="email" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Write your message" required></textarea>
+        <button type="submit">Send Message</button>
+        <p id="formMessage" class="form-message" role="alert" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer><p>&copy; 2026 Sharan Sai. Created for the Web Development Internship.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
